@@ -8,6 +8,18 @@ Este repositório contém um exemplo de implementação de um relógio utilizand
 - Ajustar a hora manualmente.
 - Iniciar e parar o relógio.
 
+## Atividade
+
+Você deve abstrair a implementação do relógio de modo que ele possa ser escalável. Isto é, ele deve estar pronto para exibir horas, dias, etc. O objetivo é criar uma estrutura de classes que permita adicionar novas funcionalidades no futuro sem a necessidade de grandes mudanças no código existente.
+
+## Modelagem
+
+1. Crie uma classe `Numero` que represente um número com dois dígitos (00 a 99). Esta classe deve ter métodos para incrementar, decrementar e formatar o número como uma string com dois dígitos.
+
+2. Faça a adaptação da classe `Relogio` para utilizar a classe `Numero` para representar minutos e segundos.
+
+3. Adicione a funcionalidade de exibição das horas. 
+
 ## Como Executar
 
 1. Clone o repositório:
