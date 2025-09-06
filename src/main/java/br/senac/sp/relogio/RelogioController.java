@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("api")
 public class RelogioController {
 
-    private Relogio relogio = new Relogio(0, 0);
+    private Relogio relogio = new Relogio(0, 0, 0);
 
     @GetMapping("tic")
     public Relogio relogio() {
@@ -35,7 +35,7 @@ public class RelogioController {
 
     @PostMapping("tempo")
     public void setTempo(@RequestBody FormTempo formTempo) {
-        relogio.setTempo(formTempo.minutos, formTempo.segundos);
+        relogio.setTempo(formTempo.minutos, formTempo.segundos, 0);
     }
 
     public record FormTempo(int minutos, int segundos) {
